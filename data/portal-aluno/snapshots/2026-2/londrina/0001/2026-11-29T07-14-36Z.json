@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "versionId": "2026-11-29T07-14-36Z",
+  "capturedAt": "2026-11-29T07:14:36.731Z",
+  "sourceLastUpdatedAt": "29/11/2026 04:16:30   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+  "semester": "2026-2",
+  "campus": {
+    "id": "londrina",
+    "name": "Londrina",
+    "code": "08"
+  },
+  "course": {
+    "id": "0001",
+    "name": "Tecnol Alimentos",
+    "sourceName": "TECNOL ALIMENTOS"
+  },
+  "source": {
+    "id": "utfpr-portal-aluno",
+    "name": "Sistema Acadêmico UTFPR",
+    "baseUrl": "https://sistemas2.utfpr.edu.br",
+    "sessionCampusCode": "01",
+    "url": "https://sistemas2.utfpr.edu.br/dpls/sistema/aluno01/mplistahorario.inicioAluno?p_curscodnr=1"
+  },
+  "fingerprint": "f56760e74a26f4aa16c0ebf3cdb90aa3c9c03459d35ccc37eea0fc8a5d55699f",
+  "previousVersionId": "2026-10-09T07-10-56Z",
+  "changes": [
+    {
+      "type": "removed",
+      "codigo": "ALM001",
+      "nome": "Introdução À Tecnologia De Alimentos"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM003",
+      "nome": "Bioquímica"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM004",
+      "nome": "Microbiologia Aplicada"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM005",
+      "nome": "Bioquímica De Alimentos"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM006",
+      "nome": "Operações Na Indústria De Alimentos 1"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM007",
+      "nome": "Nutrição"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM008",
+      "nome": "Microbiologia De Alimentos"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM009",
+      "nome": "Análise De Alimentos 3"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM010",
+      "nome": "Operações Na Indústria De Alimentos 2"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM011",
+      "nome": "Segurança Dos Alimentos"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM012",
+      "nome": "Tecnologia De Grãos, Amidos E Seus Derivados"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM013",
+      "nome": "Tecnologia De Produtos Cárneos"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM014",
+      "nome": "Análise Sensorial"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM015",
+      "nome": "Assuntos Regulatórios Em Alimentos"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM016",
+      "nome": "Tecnologia De Produtos Lácteos"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM017",
+      "nome": "Tecnologia De Frutas E Hortaliças"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM018",
+      "nome": "Embalagens"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM019",
+      "nome": "Desenvolvimento De Novos Produtos"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM020",
+      "nome": "Tecnologia De Bebidas"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM021",
+      "nome": "Tecnologia De Óleos E Gorduras Vegetais"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM024",
+      "nome": "Projeto Integrador Extensionista 2"
+    },
+    {
+      "type": "removed",
+      "codigo": "ALM025",
+      "nome": "Projeto Integrador Extensionista 3"
+    },
+    {
+      "type": "removed",
+      "codigo": "AMB003",
+      "nome": "Gestão Ambiental"
+    },
+    {
+      "type": "removed",
+      "codigo": "CHS001",
+      "nome": "Interpretação E Produção De Textos Científicos E Profissionais Na Tecnologia"
+    },
+    {
+      "type": "removed",
+      "codigo": "CHS003",
+      "nome": "Metodologia De Pesquisa"
+    },
+    {
+      "type": "removed",
+      "codigo": "EM10A",
+      "nome": "Empreendedorismo E Plano De Negócios"
+    },
+    {
+      "type": "removed",
+      "codigo": "ENP004",
+      "nome": "Gestão Da Produção E Da Qualidade"
+    },
+    {
+      "type": "removed",
+      "codigo": "ENP006",
+      "nome": "Gestão Empresarial"
+    },
+    {
+      "type": "removed",
+      "codigo": "ENP011",
+      "nome": "Gestão Da Qualidade"
+    },
+    {
+      "type": "removed",
+      "codigo": "ENP03A",
+      "nome": "Economia"
+    },
+    {
+      "type": "removed",
+      "codigo": "ENP05A",
+      "nome": "Desenvolvimento De Novos Negócios"
+    },
+    {
+      "type": "removed",
+      "codigo": "EP10A",
+      "nome": "Gestão Da Inovação E Da Tecnologia"
+    },
+    {
+      "type": "removed",
+      "codigo": "FIS001",
+      "nome": "Fenômenos Físicos Aplicados Na Tecnologia De Alimentos"
+    },
+    {
+      "type": "removed",
+      "codigo": "GP10A",
+      "nome": "Gestão De Operações E Serviços"
+    },
+    {
+      "type": "removed",
+      "codigo": "HU67A",
+      "nome": "Ética, Profissão E Cidadania"
+    },
+    {
+      "type": "removed",
+      "codigo": "HU94N",
+      "nome": "Libras 2"
+    },
+    {
+      "type": "removed",
+      "codigo": "MAT001",
+      "nome": "Tópicos De Matemática"
+    },
+    {
+      "type": "removed",
+      "codigo": "MAT005",
+      "nome": "Estatística"
+    },
+    {
+      "type": "removed",
+      "codigo": "OP69B",
+      "nome": "Processo De Projeto Em Engenharia"
+    },
+    {
+      "type": "removed",
+      "codigo": "OPEXT001",
+      "nome": "Ciência E Tecnologia Para A Comunidade"
+    },
+    {
+      "type": "removed",
+      "codigo": "QUI001",
+      "nome": "Química Geral Aplicada"
+    },
+    {
+      "type": "removed",
+      "codigo": "QUI002",
+      "nome": "Físico-Química Aplicada"
+    },
+    {
+      "type": "removed",
+      "codigo": "QUI009",
+      "nome": "Química Orgânica"
+    },
+    {
+      "type": "changed",
+      "codigo": "QUI010",
+      "nome": "Análise De Alimentos 2",
+      "fields": [
+        "turmas[0]"
+      ]
+    },
+    {
+      "type": "removed",
+      "codigo": "QUI036",
+      "nome": "Química Analítica 1"
+    },
+    {
+      "type": "removed",
+      "codigo": "TC35A",
+      "nome": "Trabalho De Conclusão De Curso 1"
+    },
+    {
+      "type": "removed",
+      "codigo": "TC36A",
+      "nome": "Trabalho De Conclusão De Curso 2"
+    },
+    {
+      "type": "removed",
+      "codigo": "TCCAL1",
+      "nome": "Trabalho De Conclusão De Curso"
+    }
+  ],
+  "payload": {
+    "curso": "TECNOL ALIMENTOS",
+    "ultima_atualizacao": "29/11/2026 04:16:30   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+    "regras_horarios": {
+      "marcadores": [],
+      "sede_sem_marcador": null
+    },
+    "disciplinas": [
+      {
+        "codigo": "ALM002",
+        "nome": "Análise De Alimentos 1",
+        "creditos": 6,
+        "creditos_assincronos": 0,
+        "horas_extensionistas": 0,
+        "turmas": [
+          {
+            "codigo": "A23",
+            "enquadramento": "Presencial",
+            "vagas_total": 20,
+            "vagas_calouros": 0,
+            "reserva": "Fechada",
+            "prioridade_cursos": [
+              [
+                "Tecnol Alimentos"
+              ]
+            ],
+            "horarios": [
+              {
+                "horario": "2N1",
+                "sala": "A308",
+                "sede": null
+              },
+              {
+                "horario": "2N2",
+                "sala": "A308",
+                "sede": null
+              },
+              {
+                "horario": "2N3",
+                "sala": "A106",
+                "sede": null
+              },
+              {
+                "horario": "2N4",
+                "sala": "A106",
+                "sede": null
+              },
+              {
+                "horario": "2N5",
+                "sala": "A106",
+                "sede": null
+              },
+              {
+                "horario": "4N1",
+                "sala": "A308",
+                "sede": null
+              }
+            ],
+            "professores": [
+              "Caroline Maria Calliari"
+            ],
+            "optativa_matrizes": []
+          }
+        ]
+      },
+      {
+        "codigo": "QUI010",
+        "nome": "Análise De Alimentos 2",
+        "creditos": 5,
+        "creditos_assincronos": 0,
+        "horas_extensionistas": 0,
+        "turmas": []
+      }
+    ]
+  }
+}
