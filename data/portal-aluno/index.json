@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T07:03:01.268Z",
+  "generatedAt": "2026-12-05T07:04:49.671Z",
   "source": {
     "id": "utfpr-portal-aluno",
     "name": "Sistema Acadêmico UTFPR",
@@ -15,8 +15,8 @@
       "courseId": "0002",
       "courseName": "Design De Moda",
       "sourceName": "DESIGN DE MODA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:08   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:04:56   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-01T07-01-40Z",
       "disciplineCount": 56,
       "classCount": 67,
@@ -281,8 +281,8 @@
       "courseId": "0005",
       "courseName": "Processos Químicos",
       "sourceName": "PROCESSOS QUÍMICOS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:09   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:04:56   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-25T21-28-57Z",
       "disciplineCount": 2,
       "classCount": 2,
@@ -333,8 +333,8 @@
       "courseId": "0007",
       "courseName": "Engenharia Têxtil",
       "sourceName": "ENGENHARIA TÊXTIL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:09   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:04:57   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 125,
       "classCount": 148,
@@ -1126,8 +1126,8 @@
       "courseId": "0009",
       "courseName": "Química",
       "sourceName": "QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:10   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:04:58   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 101,
       "classCount": 109,
@@ -1403,9 +1403,9 @@
       "courseId": "0016",
       "courseName": "Engenharia Química",
       "sourceName": "ENGENHARIA QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:13   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-12-02T06-59-52Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:04:58   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 140,
       "classCount": 169,
       "versions": [
@@ -1873,6 +1873,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:56:52   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "be8a6fd944b091bbdca011bed9ca9122dc1a02a065031a0a2773be052b0404dd",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/apucarana/0016/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-12-02T06-59-52Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "SIEQ7A",
+              "nome": "Instalações Em Sistemas Industriais",
+              "fields": [
+                "turmas[0].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1883,8 +1902,8 @@
       "courseId": "0018",
       "courseName": "Engenharia Civil",
       "sourceName": "ENGENHARIA CIVIL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:04:59   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-22T07-02-56Z",
       "disciplineCount": 137,
       "classCount": 164,
@@ -2325,9 +2344,9 @@
       "courseId": "0019",
       "courseName": "Engenharia Elétrica",
       "sourceName": "ENGENHARIA ELÉTRICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:21   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-22T07-02-56Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:04:59   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 135,
       "classCount": 164,
       "versions": [
@@ -2731,6 +2750,52 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:56:53   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "18d1cb10c29d8ead94fc57ecfe20651efd95360e1bf7033b8ad1ef096a91c502",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/apucarana/0019/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-22T07-02-56Z",
+          "changeCount": 4,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "CE69A",
+              "nome": "Conservação De Energia Elétrica",
+              "fields": [
+                "turmas[0].professores[0]",
+                "turmas[1].professores[0]"
+              ]
+            },
+            {
+              "type": "changed",
+              "codigo": "EC69A",
+              "nome": "Ética, Profissão E Cidadania",
+              "fields": [
+                "turmas[0].professores[0]"
+              ]
+            },
+            {
+              "type": "changed",
+              "codigo": "ENEL6B",
+              "nome": "Eletrônica B",
+              "fields": [
+                "turmas[0].professores[0]",
+                "turmas[0].professores[1]"
+              ]
+            },
+            {
+              "type": "changed",
+              "codigo": "FUCO5A",
+              "nome": "Análise De Circuitos Elétricos 1",
+              "fields": [
+                "turmas[0].professores[0]",
+                "turmas[1].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -2741,8 +2806,8 @@
       "courseId": "0020",
       "courseName": "Língua Inglesa",
       "sourceName": "LÍNGUA INGLESA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:25   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:00   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T06-59-09Z",
       "disciplineCount": 2,
       "classCount": 2,
@@ -2793,9 +2858,9 @@
       "courseId": "0022",
       "courseName": "Engenharia Computação",
       "sourceName": "ENGENHARIA COMPUTAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:26   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-25T07-03-28Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:00   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 126,
       "classCount": 163,
       "versions": [
@@ -3645,6 +3710,26 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:56:54   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "a8b14a1c2576d277d12440c1cb9aebea589e1bedee07dd633efeb9ecc14eea0b",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/apucarana/0022/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-25T07-03-28Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "FUCO5A",
+              "nome": "Análise De Circuitos Elétricos 1",
+              "fields": [
+                "turmas[0].professores[0]",
+                "turmas[1].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -3655,8 +3740,8 @@
       "courseId": "0003",
       "courseName": "Tecnol Alimentos",
       "sourceName": "TECNOL ALIMENTOS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:27   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:02   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-29T07-04-54Z",
       "disciplineCount": 28,
       "classCount": 36,
@@ -4120,8 +4205,8 @@
       "courseId": "0014",
       "courseName": "Técnico Integ Info",
       "sourceName": "TÉCNICO INTEG INFO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:28   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:02   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -4145,8 +4230,8 @@
       "courseId": "0022",
       "courseName": "Eng Ambiental",
       "sourceName": "ENG AMBIENTAL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:28   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:03   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-25T07-03-28Z",
       "disciplineCount": 74,
       "classCount": 145,
@@ -5689,8 +5774,8 @@
       "courseId": "0024",
       "courseName": "Ingles",
       "sourceName": "INGLES",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:29   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:03   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -5714,8 +5799,8 @@
       "courseId": "0025",
       "courseName": "Eng De Alimentos",
       "sourceName": "ENG DE ALIMENTOS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:29   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:04   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-22T07-02-56Z",
       "disciplineCount": 121,
       "classCount": 209,
@@ -6100,8 +6185,8 @@
       "courseId": "0030",
       "courseName": "Eng Civil",
       "sourceName": "ENG CIVIL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:30   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:05   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 109,
       "classCount": 189,
@@ -6197,8 +6282,8 @@
       "courseId": "0031",
       "courseName": "Eng Eletrônica",
       "sourceName": "ENG ELETRÔNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:31   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:05   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 81,
       "classCount": 147,
@@ -7554,8 +7639,8 @@
       "courseId": "0034",
       "courseName": "Lic Química",
       "sourceName": "LIC QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:32   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:06   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 68,
       "classCount": 109,
@@ -8806,8 +8891,8 @@
       "courseId": "0035",
       "courseName": "Ciênc Computação",
       "sourceName": "CIÊNC COMPUTAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:32   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:06   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-25T07-03-28Z",
       "disciplineCount": 62,
       "classCount": 119,
@@ -9800,8 +9885,8 @@
       "courseId": "0036",
       "courseName": "Espanhol",
       "sourceName": "ESPANHOL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:33   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:07   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -9825,8 +9910,8 @@
       "courseId": "0044",
       "courseName": "Alemão",
       "sourceName": "ALEMÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:33   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:07   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -9850,8 +9935,8 @@
       "courseId": "0054",
       "courseName": "Engenharia Química",
       "sourceName": "ENGENHARIA QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:34   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:08   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-05-15Z",
       "disciplineCount": 124,
       "classCount": 211,
@@ -10073,8 +10158,8 @@
       "courseId": "0059",
       "courseName": "Tec Int Info Internet",
       "sourceName": "TEC INT INFO INTERNET",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:34   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:08   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -10098,8 +10183,8 @@
       "courseId": "0060",
       "courseName": "Eng Amb/Sanitária",
       "sourceName": "ENG AMB/SANITÁRIA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:35   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:09   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-29T07-07-54Z",
       "disciplineCount": 116,
       "classCount": 198,
@@ -10415,8 +10500,8 @@
       "courseId": "0062",
       "courseName": "Tecnol Ia Aplicada",
       "sourceName": "TECNOL IA APLICADA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:35   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:09   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -10440,8 +10525,8 @@
       "courseId": "0063",
       "courseName": "Tecnol Ai Sis Autônomo",
       "sourceName": "TECNOL AI SIS AUTÔNOMO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:36   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:10   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -10465,8 +10550,8 @@
       "courseId": "0012",
       "courseName": "Inglês",
       "sourceName": "INGLÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:36   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:10   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 4,
       "classCount": 5,
@@ -10490,8 +10575,8 @@
       "courseId": "0013",
       "courseName": "Espanhol",
       "sourceName": "ESPANHOL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:37   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:11   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -10515,8 +10600,8 @@
       "courseId": "0026",
       "courseName": "Eng. Ind. Mecanica",
       "sourceName": "ENG. IND. MECANICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:37   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:11   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-29T07-04-54Z",
       "disciplineCount": 49,
       "classCount": 55,
@@ -10842,8 +10927,8 @@
       "courseId": "0027",
       "courseName": "Eng. Ind. Eletrica",
       "sourceName": "ENG. IND. ELETRICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:38   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:12   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-25T07-00-18Z",
       "disciplineCount": 77,
       "classCount": 95,
@@ -11166,8 +11251,8 @@
       "courseId": "0029",
       "courseName": "Analise De Sistemas",
       "sourceName": "ANALISE DE SISTEMAS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:41   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:12   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-10-05T15-46-23Z",
       "disciplineCount": 58,
       "classCount": 59,
@@ -11210,8 +11295,8 @@
       "courseId": "0041",
       "courseName": "Eng. Computação",
       "sourceName": "ENG. COMPUTAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:43   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:13   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-22T07-02-56Z",
       "disciplineCount": 181,
       "classCount": 222,
@@ -12684,8 +12769,8 @@
       "courseId": "0042",
       "courseName": "Eng. Eletrica",
       "sourceName": "ENG. ELETRICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:44   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:13   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-25T07-00-18Z",
       "disciplineCount": 172,
       "classCount": 214,
@@ -13098,8 +13183,8 @@
       "courseId": "0043",
       "courseName": "Eng. Mecanica",
       "sourceName": "ENG. MECANICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:46   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:14   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-02T06-59-52Z",
       "disciplineCount": 174,
       "classCount": 233,
@@ -13534,8 +13619,8 @@
       "courseId": "0046",
       "courseName": "Licenc. Matemática",
       "sourceName": "LICENC. MATEMÁTICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:47   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-25T07-00-18Z",
       "disciplineCount": 46,
       "classCount": 51,
@@ -14176,8 +14261,8 @@
       "courseId": "0049",
       "courseName": "Eng. Controle/Automa",
       "sourceName": "ENG. CONTROLE/AUTOMA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:48   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:16   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-25T07-00-18Z",
       "disciplineCount": 181,
       "classCount": 220,
@@ -14859,8 +14944,8 @@
       "courseId": "0052",
       "courseName": "Inglês Fundamental",
       "sourceName": "INGLÊS FUNDAMENTAL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:49   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -14884,8 +14969,8 @@
       "courseId": "0062",
       "courseName": "Eng. Eletrônica",
       "sourceName": "ENG. ELETRÔNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:49   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-25T07-00-18Z",
       "disciplineCount": 164,
       "classCount": 203,
@@ -15227,8 +15312,8 @@
       "courseId": "0063",
       "courseName": "Inglês Avançado",
       "sourceName": "INGLÊS AVANÇADO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:55   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:18   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -15252,8 +15337,8 @@
       "courseId": "0065",
       "courseName": "Bach Eng De Software",
       "sourceName": "BACH ENG DE SOFTWARE",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:55   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:18   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-22T07-02-56Z",
       "disciplineCount": 107,
       "classCount": 110,
@@ -15436,8 +15521,8 @@
       "courseId": "0075",
       "courseName": "Espanhol Intermediario",
       "sourceName": "ESPANHOL INTERMEDIARIO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:56   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:19   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -15461,8 +15546,8 @@
       "courseId": "0078",
       "courseName": "Espanhol Avançado",
       "sourceName": "ESPANHOL AVANÇADO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:56   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:19   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -15486,8 +15571,8 @@
       "courseId": "0080",
       "courseName": "Espanhol Avançado 2",
       "sourceName": "ESPANHOL AVANÇADO 2",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:57   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:19   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -15511,8 +15596,8 @@
       "courseId": "0082",
       "courseName": "Espanhol Avançado 3",
       "sourceName": "ESPANHOL AVANÇADO 3",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:57   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:20   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -15536,8 +15621,8 @@
       "courseId": "0096",
       "courseName": "Eng. Computação",
       "sourceName": "ENG. COMPUTAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:58   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:20   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-22T07-02-56Z",
       "disciplineCount": 128,
       "classCount": 162,
@@ -15847,8 +15932,8 @@
       "courseId": "0002",
       "courseName": "Eng.Ind.Eletrônica",
       "sourceName": "ENG.IND.ELETRÔNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:59   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:21   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-29T07-01-22Z",
       "disciplineCount": 26,
       "classCount": 114,
@@ -16539,8 +16624,8 @@
       "courseId": "0003",
       "courseName": "Eng.Ind.Eletrotécn.",
       "sourceName": "ENG.IND.ELETROTÉCN.",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:02   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:23   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-29T07-01-22Z",
       "disciplineCount": 23,
       "classCount": 113,
@@ -17070,8 +17155,8 @@
       "courseId": "0005",
       "courseName": "Eng.Ind.Mecânica",
       "sourceName": "ENG.IND.MECÂNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:04   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:24   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-02T06-59-52Z",
       "disciplineCount": 19,
       "classCount": 104,
@@ -17503,9 +17588,9 @@
       "courseId": "0006",
       "courseName": "Eng. Prod. Civil",
       "sourceName": "ENG. PROD. CIVIL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:08   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-27T07-00-50Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:26   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 13,
       "classCount": 94,
       "versions": [
@@ -18321,6 +18406,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:19   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "f3965b0fe30bfb7ab08ca7271cc7fb511488a9f221a3e45f9a79da3e5abc2941",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0006/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-27T07-00-50Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -18331,8 +18435,8 @@
       "courseId": "0034",
       "courseName": "Alemão",
       "sourceName": "ALEMÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:11   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:26   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 1,
       "classCount": 2,
@@ -18356,8 +18460,8 @@
       "courseId": "0035",
       "courseName": "Espanhol",
       "sourceName": "ESPANHOL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:11   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:27   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -18381,8 +18485,8 @@
       "courseId": "0036",
       "courseName": "Francês",
       "sourceName": "FRANCÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:12   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:27   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 2,
       "classCount": 3,
@@ -18406,8 +18510,8 @@
       "courseId": "0037",
       "courseName": "Inglês",
       "sourceName": "INGLÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:13   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:27   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 2,
       "classCount": 2,
@@ -18431,9 +18535,9 @@
       "courseId": "0039",
       "courseName": "Tecnol.Em Radiologia",
       "sourceName": "TECNOL.EM RADIOLOGIA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:14   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-27T07-00-50Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:28   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 64,
       "classCount": 157,
       "versions": [
@@ -19429,6 +19533,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:22   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "95eb4d76b9c84b47d0fee4c2fd79c9cf25139e488d2021a3f3b4b4bc21a1381b",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0039/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-27T07-00-50Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -19439,9 +19562,9 @@
       "courseId": "0185",
       "courseName": "Tecn Automação Ind",
       "sourceName": "TECN AUTOMAÇÃO IND",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:19   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:29   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 49,
       "classCount": 88,
       "versions": [
@@ -19789,6 +19912,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:23   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "18bc9888e5fca47eee1ba5b5680e5e1e9408d69acd30a9d63cf8f455efa354aa",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0185/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -19799,8 +19941,8 @@
       "courseId": "0191",
       "courseName": "Tecn Mecatrônica Ind",
       "sourceName": "TECN MECATRÔNICA IND",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:22   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:30   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -19824,8 +19966,8 @@
       "courseId": "0208",
       "courseName": "Tec Int Mecânica",
       "sourceName": "TEC INT MECÂNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:23   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:30   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -19849,8 +19991,8 @@
       "courseId": "0209",
       "courseName": "Téc Int Seg Trabalho",
       "sourceName": "TÉC INT SEG TRABALHO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:24   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:31   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -19874,8 +20016,8 @@
       "courseId": "0210",
       "courseName": "Téc Int Eletrônica",
       "sourceName": "TÉC INT ELETRÔNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:25   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:31   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -19899,8 +20041,8 @@
       "courseId": "0211",
       "courseName": "Eng Ind Automação",
       "sourceName": "ENG IND AUTOMAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:26   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:32   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-29T07-01-22Z",
       "disciplineCount": 24,
       "classCount": 114,
@@ -20506,9 +20648,9 @@
       "courseId": "0212",
       "courseName": "Eng De Computação",
       "sourceName": "ENG DE COMPUTAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:31   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-14-36Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:34   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 155,
       "classCount": 350,
       "versions": [
@@ -21328,6 +21470,25 @@
               "nome": "Álgebra Linear"
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:27   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "4688387df025a459db031c0cd3545301a48af8601cd321a25352c4d6dfea8196",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0212/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-14-36Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -21338,9 +21499,9 @@
       "courseId": "0213",
       "courseName": "Design",
       "sourceName": "DESIGN",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:43   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:36   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 69,
       "classCount": 129,
       "versions": [
@@ -21763,6 +21924,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:30   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "e70b3791afcd7a62475794a33a881f61f61049977d5c31a662ff6ba66c13eeb1",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0213/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -21773,9 +21953,9 @@
       "courseId": "0214",
       "courseName": "Educação Física",
       "sourceName": "EDUCAÇÃO FÍSICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:47   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:37   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 71,
       "classCount": 105,
       "versions": [
@@ -22037,6 +22217,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:31   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "343a54f49e7c4e764c1739e3daa2de63325a2613d0fd3cba6be1e4582bdc5eb0",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0214/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -22047,9 +22246,9 @@
       "courseId": "0215",
       "courseName": "Tecnol. Sist. Telec.",
       "sourceName": "TECNOL. SIST. TELEC.",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:51   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:38   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 74,
       "classCount": 131,
       "versions": [
@@ -22487,6 +22686,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:32   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "30770dfc1546c8457b13136e13708277bec7418e346b588c8d81f30cfa9666d1",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0215/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -22497,8 +22715,8 @@
       "courseId": "0216",
       "courseName": "Tecnol Processos Amb",
       "sourceName": "TECNOL PROCESSOS AMB",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:56   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:39   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -22522,9 +22740,9 @@
       "courseId": "0217",
       "courseName": "Tecn Design Gráfico",
       "sourceName": "TECN DESIGN GRÁFICO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:04:57   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:39   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 42,
       "classCount": 99,
       "versions": [
@@ -22768,6 +22986,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:33   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "e6e3dc77470a3db04f3a9229b240a8ce030b72c41e686414eab78f3609440b6c",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0217/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -22778,8 +23015,8 @@
       "courseId": "0218",
       "courseName": "Tecn. Comun. Inst.",
       "sourceName": "TECN. COMUN. INST.",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:00   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:40   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -22803,9 +23040,9 @@
       "courseId": "0227",
       "courseName": "Química",
       "sourceName": "QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:02   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:42   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 100,
       "classCount": 228,
       "versions": [
@@ -23462,6 +23699,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:35   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "fab07db74fa8f8a54ddfef55709d1f2f743024a748481303e53079d5db2701b5",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0227/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -23472,9 +23728,9 @@
       "courseId": "0234",
       "courseName": "Lic Letras",
       "sourceName": "LIC LETRAS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:10   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:43   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 13,
       "classCount": 38,
       "versions": [
@@ -23699,6 +23955,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:37   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "bacdf27d38a18ca9ee3e97ca80e73eed1a06f9a3b02ee121a4715c16fed61f5d",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0234/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -23709,9 +23984,9 @@
       "courseId": "0235",
       "courseName": "Lic Física",
       "sourceName": "LIC FÍSICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:12   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-27T07-00-50Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:45   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 70,
       "classCount": 138,
       "versions": [
@@ -24146,6 +24421,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:39   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "09801c9f3c5b7b7f62cb2e149a2dd18876fe97430698276d917801bf42519349",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0235/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-27T07-00-50Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[5].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -24156,9 +24450,9 @@
       "courseId": "0236",
       "courseName": "Sist De Informação",
       "sourceName": "SIST DE INFORMAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:13   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:46   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T07-02-05Z",
       "disciplineCount": 84,
       "classCount": 173,
       "versions": [
@@ -24608,6 +24902,111 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:40   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "72728a2db835ca3774d99495488de3164582da206d668c4df3e868e5c0e7b9f3",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0236/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
+        },
+        {
+          "versionId": "2026-12-05T06-59-25Z",
+          "capturedAt": "2026-12-05T06:59:25.521Z",
+          "sourceLastUpdatedAt": "05/12/2026 04:00:23   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "91a868801860d7543419121124d495b3aedbd04f61903a1db722a7d3b213f9a7",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0236/2026-12-05T06-59-25Z.json",
+          "previousVersionId": "2026-12-05T06-56-43Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "FCH7PA",
+              "nome": "Psicologia Do Trabalho",
+              "fields": [
+                "turmas[1].codigo",
+                "turmas[1].horarios[0].horario",
+                "turmas[1].horarios[0].sala",
+                "turmas[1].horarios[1].horario",
+                "turmas[1].horarios[1].sala",
+                "turmas[1].horarios[2]",
+                "turmas[1].horarios[3]",
+                "turmas[1].prioridade_cursos[0]",
+                "turmas[1].professores[0]",
+                "turmas[1].professores[1]",
+                "turmas[1].reserva",
+                "turmas[2].codigo",
+                "turmas[2].horarios[0].horario",
+                "turmas[2].horarios[0].sala",
+                "turmas[2].horarios[1].horario",
+                "turmas[2].horarios[1].sala",
+                "turmas[2].prioridade_cursos[0]",
+                "turmas[2].professores[0]",
+                "turmas[2].reserva",
+                "turmas[3]",
+                "turmas[4]",
+                "turmas[5]",
+                "turmas[6]",
+                "turmas[7]",
+                "turmas[8]"
+              ]
+            }
+          ]
+        },
+        {
+          "versionId": "2026-12-05T07-02-05Z",
+          "capturedAt": "2026-12-05T07:02:05.880Z",
+          "sourceLastUpdatedAt": "05/12/2026 04:03:03   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "72728a2db835ca3774d99495488de3164582da206d668c4df3e868e5c0e7b9f3",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0236/2026-12-05T07-02-05Z.json",
+          "previousVersionId": "2026-12-05T06-59-25Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "FCH7PA",
+              "nome": "Psicologia Do Trabalho",
+              "fields": [
+                "turmas[1].codigo",
+                "turmas[1].horarios[0].horario",
+                "turmas[1].horarios[0].sala",
+                "turmas[1].horarios[1].horario",
+                "turmas[1].horarios[1].sala",
+                "turmas[1].horarios[2]",
+                "turmas[1].horarios[3]",
+                "turmas[1].prioridade_cursos[0]",
+                "turmas[1].professores[0]",
+                "turmas[1].professores[1]",
+                "turmas[1].reserva",
+                "turmas[2].codigo",
+                "turmas[2].horarios[0].horario",
+                "turmas[2].horarios[0].sala",
+                "turmas[2].horarios[1].horario",
+                "turmas[2].horarios[1].sala",
+                "turmas[2].prioridade_cursos[0]",
+                "turmas[2].professores[0]",
+                "turmas[2].reserva",
+                "turmas[3]",
+                "turmas[4]",
+                "turmas[5]",
+                "turmas[6]",
+                "turmas[7]",
+                "turmas[8]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -24618,9 +25017,9 @@
       "courseId": "0239",
       "courseName": "Arquitet E Urbanismo",
       "sourceName": "ARQUITET E URBANISMO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:48   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 96,
       "classCount": 160,
       "versions": [
@@ -25105,6 +25504,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:42   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "acd67766b849538220bc262b3b3e1fcb730cc8cd13f4c55170ac482abf4c18e7",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0239/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -25115,9 +25533,9 @@
       "courseId": "0250",
       "courseName": "Eng Eletrônica",
       "sourceName": "ENG ELETRÔNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:18   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:49   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 151,
       "classCount": 324,
       "versions": [
@@ -26001,6 +26419,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:43   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "6fdec7fe74ddf723f27a8d7419269ccbdcf14ad443d9a90f4eec512fc45a3424",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0250/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -26011,9 +26448,9 @@
       "courseId": "0251",
       "courseName": "Eng Elétrica",
       "sourceName": "ENG ELÉTRICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:20   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:51   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 144,
       "classCount": 399,
       "versions": [
@@ -27113,6 +27550,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:46   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "addfab7e77f56e3aef4fc04db8aab497be89e46df2bdcfcaf97444f9c9484e7e",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0251/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -27123,9 +27579,9 @@
       "courseId": "0252",
       "courseName": "Eng Contr/Automação",
       "sourceName": "ENG CONTR/AUTOMAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:23   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:54   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 147,
       "classCount": 398,
       "versions": [
@@ -28216,6 +28672,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:48   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "32e00334deeaeffb6a9acabffb3f415c9517f9bdaada90c2771eb613aa5c58fa",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0252/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -28226,9 +28701,9 @@
       "courseId": "0253",
       "courseName": "Eng Mecânica",
       "sourceName": "ENG MECÂNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:26   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-12-02T06-59-52Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:56   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 122,
       "classCount": 371,
       "versions": [
@@ -29036,6 +29511,46 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:50   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "b67836f998ebb77aa4d325f4784f3ca76013fee205202db9353069ecfd8009ab",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0253/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-12-02T06-59-52Z",
+          "changeCount": 3,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            },
+            {
+              "type": "changed",
+              "codigo": "MEC7EX1",
+              "nome": "Disciplina Extensionista A",
+              "fields": [
+                "turmas[2].professores[0]",
+                "turmas[2].professores[1]",
+                "turmas[2].professores[2]"
+              ]
+            },
+            {
+              "type": "changed",
+              "codigo": "MEC7EX2",
+              "nome": "Disciplina Extensionista B",
+              "fields": [
+                "turmas[0].professores[0]",
+                "turmas[0].professores[1]",
+                "turmas[0].professores[2]",
+                "turmas[0].professores[3]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -29046,9 +29561,9 @@
       "courseId": "0254",
       "courseName": "Eng Civil",
       "sourceName": "ENG CIVIL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:28   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:58   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 103,
       "classCount": 250,
       "versions": [
@@ -29763,6 +30278,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:52   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "f9a559cb755d601fc4422aa069fb11bf3d814a5843a5581aabc84f23fbc888de",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0254/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -29773,9 +30307,9 @@
       "courseId": "0265",
       "courseName": "Lic Matemática",
       "sourceName": "LIC MATEMÁTICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:29   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-27T07-00-50Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:59   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 70,
       "classCount": 189,
       "versions": [
@@ -30343,6 +30877,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:53   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "4f72ccbee853be70a6f94454ac9c9b75af48c9cd28f4021fcda3c9b6b53f8503",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0265/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-27T07-00-50Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[5].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -30353,9 +30906,9 @@
       "courseId": "0274",
       "courseName": "Administração",
       "sourceName": "ADMINISTRAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:31   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:00   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 65,
       "classCount": 103,
       "versions": [
@@ -30774,6 +31327,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:54   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "3a1d5203412175343d655ff3eee7746cf7788c8c76fdab52fe2ef969bbb9b864",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0274/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -30784,9 +31356,9 @@
       "courseId": "0278",
       "courseName": "Lic Química",
       "sourceName": "LIC QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:32   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:01   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 85,
       "classCount": 228,
       "versions": [
@@ -31317,6 +31889,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:55   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "0c73779c5c45fa14e2f23ccabb2c87ef1dafb5d1f06c6639f958773c668a531c",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0278/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[5].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -31327,9 +31918,9 @@
       "courseId": "0298",
       "courseName": "Comunic Organizacional",
       "sourceName": "COMUNIC ORGANIZACIONAL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:34   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-12-02T06-59-52Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:03   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 69,
       "classCount": 114,
       "versions": [
@@ -31964,6 +32555,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:57   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "1cf43dac259b96766a93931959af58e677c747fa057597f34938d3a6ffdf54d9",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0298/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-12-02T06-59-52Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -31974,8 +32584,8 @@
       "courseId": "0317",
       "courseName": "Pfol",
       "sourceName": "PFOL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:35   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:03   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -31999,9 +32609,9 @@
       "courseId": "0340",
       "courseName": "Lic Letras Inglês",
       "sourceName": "LIC LETRAS INGLÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:35   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-27T07-00-50Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:04   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 65,
       "classCount": 99,
       "versions": [
@@ -32132,6 +32742,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:58   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "dea6af5955f3e17ab62488e4014aa9d44a6a82630f5a0163a67e92a80906954d",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0340/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-27T07-00-50Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[5].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -32142,9 +32771,9 @@
       "courseId": "0341",
       "courseName": "Eng Mecatrônica",
       "sourceName": "ENG MECATRÔNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:37   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:05   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 175,
       "classCount": 432,
       "versions": [
@@ -33074,6 +33703,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:57:59   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "887e3195433654cc1a22616ae0490fac2043f9762d88030b7eef2606f9518c0f",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0341/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -33084,9 +33732,9 @@
       "courseId": "0343",
       "courseName": "Lic Letras Português",
       "sourceName": "LIC LETRAS PORTUGUÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:39   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-12-02T06-59-52Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:06   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 51,
       "classCount": 79,
       "versions": [
@@ -33403,6 +34051,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:58:01   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "ab19999fbd6564c71bf091cfc958888cb0c4d5f87d3ce46127057744e333f4ee",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0343/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-12-02T06-59-52Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[5].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -33413,9 +34080,9 @@
       "courseId": "0362",
       "courseName": "Eng Amb/Sanitária",
       "sourceName": "ENG AMB/SANITÁRIA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:40   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:07   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 102,
       "classCount": 250,
       "versions": [
@@ -34125,6 +34792,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:58:01   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "ff50355aebc601b8c5f99368e9ddb8fde0186f1449a9f12963f2fd7999b22741",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0362/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -34135,9 +34821,9 @@
       "courseId": "0398",
       "courseName": "Química Ambiental",
       "sourceName": "QUÍMICA AMBIENTAL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:48   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:08   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 79,
       "classCount": 156,
       "versions": [
@@ -34704,6 +35390,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:58:02   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "78c44127b50f0972f889c147f5151d807951c821fee647d6d3f6c0bb2699a22e",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0398/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -34714,9 +35419,9 @@
       "courseId": "0406",
       "courseName": "Eng. Da Produção",
       "sourceName": "ENG. DA PRODUÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:05:53   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-29T07-01-22Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:09   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 50,
       "classCount": 200,
       "versions": [
@@ -35459,6 +36164,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:58:03   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "fa4748d9d2b18f2f0e7ba500caa2882bc731d037ed8c093197e5475467cd13f2",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0406/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-29T07-01-22Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -35469,9 +36193,9 @@
       "courseId": "0409",
       "courseName": "Lic Fisica 9",
       "sourceName": "LIC FISICA 9",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:00   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-11-27T07-00-50Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:10   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 68,
       "classCount": 132,
       "versions": [
@@ -35883,6 +36607,25 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:58:04   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "eb5d351884707d67c2f9f9d9af79c41e6252d5af1fef3fdfe864594528f46f1c",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/curitiba/0409/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-11-27T07-00-50Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EDU70J",
+              "nome": "Libras",
+              "fields": [
+                "turmas[4].professores[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -35893,8 +36636,8 @@
       "courseId": "0004",
       "courseName": "Zootecnia",
       "sourceName": "ZOOTECNIA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:05   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:11   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-29T07-04-54Z",
       "disciplineCount": 140,
       "classCount": 150,
@@ -37592,8 +38335,8 @@
       "courseId": "0006",
       "courseName": "Eng. Florestal",
       "sourceName": "ENG. FLORESTAL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:11   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:12   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-10-24T07-03-02Z",
       "disciplineCount": 133,
       "classCount": 139,
@@ -37685,8 +38428,8 @@
       "courseId": "0009",
       "courseName": "Educação Do Campo",
       "sourceName": "EDUCAÇÃO DO CAMPO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:12   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:12   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -37710,8 +38453,8 @@
       "courseId": "0010",
       "courseName": "Ciências Biológicas",
       "sourceName": "CIÊNCIAS BIOLÓGICAS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:13   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:13   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-10-15T07-02-57Z",
       "disciplineCount": 88,
       "classCount": 92,
@@ -37862,8 +38605,8 @@
       "courseId": "0011",
       "courseName": "Agronomia",
       "sourceName": "AGRONOMIA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:14   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:14   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 199,
       "classCount": 218,
@@ -38066,8 +38809,8 @@
       "courseId": "0016",
       "courseName": "Inglês - 1",
       "sourceName": "INGLÊS - 1",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 2,
       "classCount": 2,
@@ -38091,8 +38834,8 @@
       "courseId": "0017",
       "courseName": "Inglês - 2",
       "sourceName": "INGLÊS - 2",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -38116,8 +38859,8 @@
       "courseId": "0018",
       "courseName": "Bach Eng De Software",
       "sourceName": "BACH ENG DE SOFTWARE",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-22T07-02-56Z",
       "disciplineCount": 54,
       "classCount": 67,
@@ -38208,8 +38951,8 @@
       "courseId": "0019",
       "courseName": "Eng. Bioproc. E Biote",
       "sourceName": "ENG. BIOPROC. E BIOTE",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:16   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:16   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 101,
       "classCount": 104,
@@ -38439,8 +39182,8 @@
       "courseId": "0022",
       "courseName": "Alemão",
       "sourceName": "ALEMÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:16   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -38464,8 +39207,8 @@
       "courseId": "0023",
       "courseName": "Ingles 2",
       "sourceName": "INGLES 2",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -38489,8 +39232,8 @@
       "courseId": "0024",
       "courseName": "Inglês - 3",
       "sourceName": "INGLÊS - 3",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -38514,8 +39257,8 @@
       "courseId": "0028",
       "courseName": "Francês",
       "sourceName": "FRANCÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:18   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -38539,8 +39282,8 @@
       "courseId": "0040",
       "courseName": "Biologia Bacharelado",
       "sourceName": "BIOLOGIA BACHARELADO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:18   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:18   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-02T06-59-52Z",
       "disciplineCount": 83,
       "classCount": 87,
@@ -38644,8 +39387,8 @@
       "courseId": "0042",
       "courseName": "Português Para Estrang",
       "sourceName": "PORTUGUÊS PARA ESTRANG",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:19   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:18   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -38669,8 +39412,8 @@
       "courseId": "0001",
       "courseName": "Tecnol Em Alimentos",
       "sourceName": "TECNOL EM ALIMENTOS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:19   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:19   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 17,
       "classCount": 28,
@@ -38694,8 +39437,8 @@
       "courseId": "0002",
       "courseName": "Eng. Ambiental",
       "sourceName": "ENG. AMBIENTAL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:21   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:20   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-10-24T07-03-02Z",
       "disciplineCount": 88,
       "classCount": 122,
@@ -38884,8 +39627,8 @@
       "courseId": "0007",
       "courseName": "Lic. Informática",
       "sourceName": "LIC. INFORMÁTICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:21   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:20   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-25T21-28-57Z",
       "disciplineCount": 39,
       "classCount": 48,
@@ -38928,8 +39671,8 @@
       "courseId": "0011",
       "courseName": "Eng. Química",
       "sourceName": "ENG. QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:24   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:21   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 105,
       "classCount": 139,
@@ -39539,8 +40282,8 @@
       "courseId": "0012",
       "courseName": "Inglês",
       "sourceName": "INGLÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:25   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:22   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 3,
       "classCount": 3,
@@ -39564,8 +40307,8 @@
       "courseId": "0015",
       "courseName": "Eng. De Alimentos",
       "sourceName": "ENG. DE ALIMENTOS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:25   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:22   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-02T06-59-52Z",
       "disciplineCount": 94,
       "classCount": 128,
@@ -39847,8 +40590,8 @@
       "courseId": "0016",
       "courseName": "Francês",
       "sourceName": "FRANCÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:26   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:23   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 3,
       "classCount": 3,
@@ -39872,8 +40615,8 @@
       "courseId": "0021",
       "courseName": "Agronomia",
       "sourceName": "AGRONOMIA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:26   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:23   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-02T06-59-52Z",
       "disciplineCount": 103,
       "classCount": 133,
@@ -40070,8 +40813,8 @@
       "courseId": "0025",
       "courseName": "Sist. Informação",
       "sourceName": "SIST. INFORMAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:27   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:23   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 68,
       "classCount": 81,
@@ -40508,8 +41251,8 @@
       "courseId": "0028",
       "courseName": "Eng. Amb. Sanitária",
       "sourceName": "ENG. AMB. SANITÁRIA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:28   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:24   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-10-24T07-03-02Z",
       "disciplineCount": 88,
       "classCount": 122,
@@ -41524,8 +42267,8 @@
       "courseId": "0001",
       "courseName": "Eng. Mecânica",
       "sourceName": "ENG. MECÂNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:28   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:25   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-22T07-02-56Z",
       "disciplineCount": 74,
       "classCount": 84,
@@ -41685,8 +42428,8 @@
       "courseId": "0002",
       "courseName": "Sistemas Internet",
       "sourceName": "SISTEMAS INTERNET",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:30   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:26   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-10-16T08-23-46Z",
       "disciplineCount": 36,
       "classCount": 38,
@@ -41732,8 +42475,8 @@
       "courseId": "0003",
       "courseName": "Inglês",
       "sourceName": "INGLÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:31   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:27   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -41757,8 +42500,8 @@
       "courseId": "0005",
       "courseName": "Eng. Civil",
       "sourceName": "ENG. CIVIL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:32   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:28   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T06-59-09Z",
       "disciplineCount": 64,
       "classCount": 67,
@@ -41817,8 +42560,8 @@
       "courseId": "0006",
       "courseName": "Manutenção Industrial",
       "sourceName": "MANUTENÇÃO INDUSTRIAL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:33   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:28   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -41842,8 +42585,8 @@
       "courseId": "0008",
       "courseName": "Inglês P/ Engenharias",
       "sourceName": "INGLÊS P/ ENGENHARIAS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:33   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:29   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -41867,8 +42610,8 @@
       "courseId": "0013",
       "courseName": "Eng. Mecatrônica",
       "sourceName": "ENG. MECATRÔNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:34   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:29   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-03T07-03-57Z",
       "disciplineCount": 60,
       "classCount": 65,
@@ -41930,8 +42673,8 @@
       "courseId": "0016",
       "courseName": "Arquitet E Urbanismo",
       "sourceName": "ARQUITET E URBANISMO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:38   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:30   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 7,
       "classCount": 7,
@@ -41955,8 +42698,8 @@
       "courseId": "0001",
       "courseName": "Tecnol Alimentos",
       "sourceName": "TECNOL ALIMENTOS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:39   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:30   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-29T07-18-44Z",
       "disciplineCount": 49,
       "classCount": 50,
@@ -42839,8 +43582,8 @@
       "courseId": "0003",
       "courseName": "Eng. Amb. E Sanit.",
       "sourceName": "ENG. AMB. E SANIT.",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:42   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:31   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-07T07-03-23Z",
       "disciplineCount": 98,
       "classCount": 107,
@@ -42903,8 +43646,8 @@
       "courseId": "0012",
       "courseName": "Eng De Materiais",
       "sourceName": "ENG DE MATERIAIS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:43   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:32   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 98,
       "classCount": 104,
@@ -43439,8 +44182,8 @@
       "courseId": "0017",
       "courseName": "Lic Em Química",
       "sourceName": "LIC EM QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:43   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:32   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-07T07-03-23Z",
       "disciplineCount": 60,
       "classCount": 61,
@@ -43527,8 +44270,8 @@
       "courseId": "0023",
       "courseName": "Eng Mecânica",
       "sourceName": "ENG MECÂNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:44   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:33   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-29T07-04-54Z",
       "disciplineCount": 92,
       "classCount": 107,
@@ -44005,8 +44748,8 @@
       "courseId": "0025",
       "courseName": "Eng De Produção",
       "sourceName": "ENG DE PRODUÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:45   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:34   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-29T07-22-38Z",
       "disciplineCount": 100,
       "classCount": 115,
@@ -44275,8 +45018,8 @@
       "courseId": "0028",
       "courseName": "Eng Química",
       "sourceName": "ENG QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:46   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:34   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 96,
       "classCount": 115,
@@ -44434,8 +45177,8 @@
       "courseId": "0043",
       "courseName": "Eng. Ambiental",
       "sourceName": "ENG. AMBIENTAL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:47   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:35   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 6,
       "classCount": 6,
@@ -44459,8 +45202,8 @@
       "courseId": "0044",
       "courseName": "Sistemas De Informação",
       "sourceName": "SISTEMAS DE INFORMAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:47   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:35   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-10-15T07-02-57Z",
       "disciplineCount": 30,
       "classCount": 30,
@@ -44504,8 +45247,8 @@
       "courseId": "0045",
       "courseName": "Ciência De Dados I A",
       "sourceName": "CIÊNCIA DE DADOS I A",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:47   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:36   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 7,
       "classCount": 7,
@@ -44529,8 +45272,8 @@
       "courseId": "0107",
       "courseName": "Alemão",
       "sourceName": "ALEMÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:48   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:36   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -44554,8 +45297,8 @@
       "courseId": "0108",
       "courseName": "Espanhol",
       "sourceName": "ESPANHOL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:48   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:37   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -44579,8 +45322,8 @@
       "courseId": "0109",
       "courseName": "Inglês",
       "sourceName": "INGLÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:49   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:37   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 3,
       "classCount": 3,
@@ -44604,8 +45347,8 @@
       "courseId": "0165",
       "courseName": "Língua Alemã",
       "sourceName": "LÍNGUA ALEMÃ",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:49   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:37   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -44629,8 +45372,8 @@
       "courseId": "0166",
       "courseName": "Língua Francesa",
       "sourceName": "LÍNGUA FRANCESA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:49   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:38   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -44654,8 +45397,8 @@
       "courseId": "0168",
       "courseName": "Tecnol Em Gestão Amb",
       "sourceName": "TECNOL EM GESTÃO AMB",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:50   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:38   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 29,
       "classCount": 47,
@@ -45022,8 +45765,8 @@
       "courseId": "0169",
       "courseName": "Tecnol Em Alimentos",
       "sourceName": "TECNOL EM ALIMENTOS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:50   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:38   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 55,
       "classCount": 84,
@@ -45592,8 +46335,8 @@
       "courseId": "0171",
       "courseName": "Língua Italiana",
       "sourceName": "LÍNGUA ITALIANA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:51   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:39   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -45617,8 +46360,8 @@
       "courseId": "0175",
       "courseName": "Tecnol.Manut.Indl.",
       "sourceName": "TECNOL.MANUT.INDL.",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:51   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:39   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 53,
       "classCount": 73,
@@ -46096,8 +46839,8 @@
       "courseId": "0176",
       "courseName": "Tecnol.Anál.Des.Sis.",
       "sourceName": "TECNOL.ANÁL.DES.SIS.",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:52   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:40   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -46121,8 +46864,8 @@
       "courseId": "0200",
       "courseName": "Eng.Produção",
       "sourceName": "ENG.PRODUÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:53   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:40   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 81,
       "classCount": 154,
@@ -46669,8 +47412,8 @@
       "courseId": "0201",
       "courseName": "Engenharia Alimentos",
       "sourceName": "ENGENHARIA ALIMENTOS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:53   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:41   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 91,
       "classCount": 169,
@@ -47673,8 +48416,8 @@
       "courseId": "0202",
       "courseName": "Engenharia Ambiental",
       "sourceName": "ENGENHARIA AMBIENTAL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:54   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:42   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 57,
       "classCount": 119,
@@ -48077,8 +48820,8 @@
       "courseId": "0219",
       "courseName": "Ciência Computação",
       "sourceName": "CIÊNCIA COMPUTAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:55   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:42   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 68,
       "classCount": 115,
@@ -48667,8 +49410,8 @@
       "courseId": "0220",
       "courseName": "Engenharia Elétrica",
       "sourceName": "ENGENHARIA ELÉTRICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:55   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:43   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 81,
       "classCount": 153,
@@ -49199,8 +49942,8 @@
       "courseId": "0262",
       "courseName": "Licenc.Química",
       "sourceName": "LICENC.QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:56   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:43   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 71,
       "classCount": 123,
@@ -49691,8 +50434,8 @@
       "courseId": "0280",
       "courseName": "Eng Amb/Sanitária",
       "sourceName": "ENG AMB/SANITÁRIA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:57   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:44   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 84,
       "classCount": 156,
@@ -50193,8 +50936,8 @@
       "courseId": "0282",
       "courseName": "Química Industrial",
       "sourceName": "QUÍMICA INDUSTRIAL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:58   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:45   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 63,
       "classCount": 114,
@@ -50698,8 +51441,8 @@
       "courseId": "0286",
       "courseName": "Gestão Do Agronegócio",
       "sourceName": "GESTÃO DO AGRONEGÓCIO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:58   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:45   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 60,
       "classCount": 84,
@@ -51214,8 +51957,8 @@
       "courseId": "0288",
       "courseName": "Tecnol Segurança Ciber",
       "sourceName": "TECNOL SEGURANÇA CIBER",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:06:59   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:46   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-27T07-00-50Z",
       "disciplineCount": 10,
       "classCount": 19,
@@ -51522,8 +52265,8 @@
       "courseId": "0139",
       "courseName": "Lic Matematica (Anual)",
       "sourceName": "LIC MATEMATICA (ANUAL)",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:00   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:46   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-15T06-56-55Z",
       "disciplineCount": 9,
       "classCount": 9,
@@ -51738,8 +52481,8 @@
       "courseId": "0166",
       "courseName": "Ciências Contábeis",
       "sourceName": "CIÊNCIAS CONTÁBEIS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:00   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:46   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 26,
       "classCount": 28,
@@ -51763,8 +52506,8 @@
       "courseId": "0167",
       "courseName": "Administração",
       "sourceName": "ADMINISTRAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:01   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:47   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 19,
       "classCount": 20,
@@ -51788,8 +52531,8 @@
       "courseId": "0172",
       "courseName": "Tec Manutenção",
       "sourceName": "TEC MANUTENÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:01   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:47   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-29T07-28-09Z",
       "disciplineCount": 76,
       "classCount": 84,
@@ -52359,8 +53102,8 @@
       "courseId": "0185",
       "courseName": "Química",
       "sourceName": "QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:02   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:48   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-15T06-56-55Z",
       "disciplineCount": 65,
       "classCount": 104,
@@ -53105,8 +53848,8 @@
       "courseId": "0186",
       "courseName": "Tec Analise Des Sist",
       "sourceName": "TEC ANALISE DES SIST",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:03   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:49   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-03T07-03-57Z",
       "disciplineCount": 56,
       "classCount": 58,
@@ -53852,8 +54595,8 @@
       "courseId": "0192",
       "courseName": "Letras (Sem)",
       "sourceName": "LETRAS (SEM)",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:03   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:49   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-03T07-03-57Z",
       "disciplineCount": 73,
       "classCount": 76,
@@ -54401,8 +55144,8 @@
       "courseId": "0195",
       "courseName": "Eng De Computação",
       "sourceName": "ENG DE COMPUTAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:04   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:50   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-03T07-03-57Z",
       "disciplineCount": 121,
       "classCount": 192,
@@ -55341,8 +56084,8 @@
       "courseId": "0202",
       "courseName": "Engenharia Elétrica",
       "sourceName": "ENGENHARIA ELÉTRICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:05   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:51   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 117,
       "classCount": 178,
@@ -56397,8 +57140,8 @@
       "courseId": "0203",
       "courseName": "Engenharia Civil",
       "sourceName": "ENGENHARIA CIVIL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:06   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:51   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 114,
       "classCount": 186,
@@ -57696,8 +58439,8 @@
       "courseId": "0204",
       "courseName": "Eng Mecânica",
       "sourceName": "ENG MECÂNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:07   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:52   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 118,
       "classCount": 177,
@@ -58735,8 +59478,8 @@
       "courseId": "0221",
       "courseName": "Agrimensura",
       "sourceName": "AGRIMENSURA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:08   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:53   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -58760,8 +59503,8 @@
       "courseId": "0228",
       "courseName": "Agronomia",
       "sourceName": "AGRONOMIA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:09   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:53   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 124,
       "classCount": 155,
@@ -59397,8 +60140,8 @@
       "courseId": "0231",
       "courseName": "Espanhol",
       "sourceName": "ESPANHOL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:09   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:54   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -59422,8 +60165,8 @@
       "courseId": "0232",
       "courseName": "Inglês",
       "sourceName": "INGLÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:10   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:54   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 5,
       "classCount": 5,
@@ -59447,8 +60190,8 @@
       "courseId": "0233",
       "courseName": "Extra-Curricular",
       "sourceName": "EXTRA-CURRICULAR",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:10   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:55   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -59472,8 +60215,8 @@
       "courseId": "0234",
       "courseName": "Frances",
       "sourceName": "FRANCES",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:11   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:55   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -59497,8 +60240,8 @@
       "courseId": "0235",
       "courseName": "Alemão",
       "sourceName": "ALEMÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:12   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:56   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -59522,8 +60265,8 @@
       "courseId": "0239",
       "courseName": "Italiano",
       "sourceName": "ITALIANO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:13   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:57   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -59547,8 +60290,8 @@
       "courseId": "0253",
       "courseName": "Lic. Matemática (Sem)",
       "sourceName": "LIC. MATEMÁTICA (SEM)",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:14   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:58   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-29T07-01-22Z",
       "disciplineCount": 30,
       "classCount": 30,
@@ -60023,8 +60766,8 @@
       "courseId": "0258",
       "courseName": "Ciências Contábeis",
       "sourceName": "CIÊNCIAS CONTÁBEIS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:59   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-10-02T23-49-34Z",
       "disciplineCount": 49,
       "classCount": 52,
@@ -60340,8 +61083,8 @@
       "courseId": "0259",
       "courseName": "Administração",
       "sourceName": "ADMINISTRAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:06:59   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-10-13T07-06-16Z",
       "disciplineCount": 39,
       "classCount": 41,
@@ -60494,8 +61237,8 @@
       "courseId": "0264",
       "courseName": "Eng Cart Agrimensura",
       "sourceName": "ENG CART AGRIMENSURA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:16   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:00   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-15T06-56-55Z",
       "disciplineCount": 72,
       "classCount": 127,
@@ -61359,8 +62102,8 @@
       "courseId": "0272",
       "courseName": "Química",
       "sourceName": "QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:00   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 96,
       "classCount": 135,
@@ -63215,8 +63958,8 @@
       "courseId": "0001",
       "courseName": "Tecnol. Alimentos",
       "sourceName": "TECNOL. ALIMENTOS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:01   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -63240,8 +63983,8 @@
       "courseId": "0005",
       "courseName": "Tecnol. Automação Ind.",
       "sourceName": "TECNOL. AUTOMAÇÃO IND.",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:19   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:02   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-10-05T15-46-23Z",
       "disciplineCount": 51,
       "classCount": 52,
@@ -63304,8 +64047,8 @@
       "courseId": "0012",
       "courseName": "Línguas Estr. Mod.",
       "sourceName": "LÍNGUAS ESTR. MOD.",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:19   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:02   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -63329,8 +64072,8 @@
       "courseId": "0024",
       "courseName": "Tecnol. Análise D.Sist",
       "sourceName": "TECNOL. ANÁLISE D.SIST",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:20   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:03   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 38,
       "classCount": 39,
@@ -63405,8 +64148,8 @@
       "courseId": "0025",
       "courseName": "Tecnol. Fab. Mecânica",
       "sourceName": "TECNOL. FAB. MECÂNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:21   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:03   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 6,
       "classCount": 6,
@@ -63430,8 +64173,8 @@
       "courseId": "0037",
       "courseName": "Engenharia Química",
       "sourceName": "ENGENHARIA QUÍMICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:21   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:04   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-04T06-59-53Z",
       "disciplineCount": 79,
       "classCount": 177,
@@ -63661,8 +64404,8 @@
       "courseId": "0038",
       "courseName": "Engenharia Mecânica",
       "sourceName": "ENGENHARIA MECÂNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:22   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:04   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-04T06-59-53Z",
       "disciplineCount": 81,
       "classCount": 190,
@@ -63800,8 +64543,8 @@
       "courseId": "0039",
       "courseName": "Ciência Da Computação",
       "sourceName": "CIÊNCIA DA COMPUTAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:23   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:05   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-04T06-59-53Z",
       "disciplineCount": 54,
       "classCount": 96,
@@ -63893,8 +64636,8 @@
       "courseId": "0040",
       "courseName": "Engenharia Eletrônica",
       "sourceName": "ENGENHARIA ELETRÔNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:24   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:06   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 2,
       "classCount": 2,
@@ -63918,8 +64661,8 @@
       "courseId": "0041",
       "courseName": "Engenharia De Produção",
       "sourceName": "ENGENHARIA DE PRODUÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:25   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:06   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-04T06-59-53Z",
       "disciplineCount": 82,
       "classCount": 163,
@@ -64272,8 +65015,8 @@
       "courseId": "0043",
       "courseName": "Inglês",
       "sourceName": "INGLÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:26   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:07   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -64297,8 +65040,8 @@
       "courseId": "0044",
       "courseName": "Alemão",
       "sourceName": "ALEMÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:26   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:07   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -64322,8 +65065,8 @@
       "courseId": "0045",
       "courseName": "Francês",
       "sourceName": "FRANCÊS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:26   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:08   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -64347,8 +65090,8 @@
       "courseId": "0052",
       "courseName": "Espanhol",
       "sourceName": "ESPANHOL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:27   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:08   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -64372,8 +65115,8 @@
       "courseId": "0053",
       "courseName": "Inglês Instrumental",
       "sourceName": "INGLÊS INSTRUMENTAL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:27   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:08   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -64397,8 +65140,8 @@
       "courseId": "0066",
       "courseName": "Ciências Naturais",
       "sourceName": "CIÊNCIAS NATURAIS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:28   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:09   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -64422,8 +65165,8 @@
       "courseId": "0071",
       "courseName": "Inglês Intensivo",
       "sourceName": "INGLÊS INTENSIVO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:28   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:09   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -64447,8 +65190,8 @@
       "courseId": "0072",
       "courseName": "Francês Intensivo",
       "sourceName": "FRANCÊS INTENSIVO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:29   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:09   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -64472,8 +65215,8 @@
       "courseId": "0073",
       "courseName": "Alemão Intensivo",
       "sourceName": "ALEMÃO INTENSIVO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:29   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:10   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -64497,8 +65240,8 @@
       "courseId": "0082",
       "courseName": "Eng Bioproc E Biotec",
       "sourceName": "ENG BIOPROC E BIOTEC",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:30   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:10   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-04T06-59-53Z",
       "disciplineCount": 80,
       "classCount": 168,
@@ -64673,8 +65416,8 @@
       "courseId": "0084",
       "courseName": "Ciências Biológicas",
       "sourceName": "CIÊNCIAS BIOLÓGICAS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:31   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:11   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-10-29T07-14-50Z",
       "disciplineCount": 54,
       "classCount": 58,
@@ -65253,8 +65996,8 @@
       "courseId": "0085",
       "courseName": "Engenharia Elétrica",
       "sourceName": "ENGENHARIA ELÉTRICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:31   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:11   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-12-04T06-59-53Z",
       "disciplineCount": 67,
       "classCount": 156,
@@ -65694,8 +66437,8 @@
       "courseId": "0091",
       "courseName": "Lic Computação - Umu",
       "sourceName": "LIC COMPUTAÇÃO - UMU",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:32   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:12   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 10,
       "classCount": 10,
@@ -65719,8 +66462,8 @@
       "courseId": "0094",
       "courseName": "Lic Computação - Sca",
       "sourceName": "LIC COMPUTAÇÃO - SCA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:33   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:12   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 8,
       "classCount": 8,
@@ -65744,8 +66487,8 @@
       "courseId": "0095",
       "courseName": "Lic Computação - Tbo",
       "sourceName": "LIC COMPUTAÇÃO - TBO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:33   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:13   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 9,
       "classCount": 9,
@@ -65769,8 +66512,8 @@
       "courseId": "0096",
       "courseName": "Lic Computação - Rio",
       "sourceName": "LIC COMPUTAÇÃO - RIO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:34   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:13   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 9,
       "classCount": 10,
@@ -65794,8 +66537,8 @@
       "courseId": "0097",
       "courseName": "Lic Computação - Res",
       "sourceName": "LIC COMPUTAÇÃO - RES",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:34   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:13   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -65819,8 +66562,8 @@
       "courseId": "0098",
       "courseName": "Lic Computação - Ppa",
       "sourceName": "LIC COMPUTAÇÃO - PPA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:35   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:14   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 8,
       "classCount": 8,
@@ -65844,8 +66587,8 @@
       "courseId": "0099",
       "courseName": "Lic Computação - Par",
       "sourceName": "LIC COMPUTAÇÃO - PAR",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:35   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:14   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 9,
       "classCount": 9,
@@ -65869,8 +66612,8 @@
       "courseId": "0100",
       "courseName": "Lic Computação - Pal",
       "sourceName": "LIC COMPUTAÇÃO - PAL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:36   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:14   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 9,
       "classCount": 9,
@@ -65894,8 +66637,8 @@
       "courseId": "0101",
       "courseName": "Lic Computação - Jac",
       "sourceName": "LIC COMPUTAÇÃO - JAC",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:36   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 8,
       "classCount": 8,
@@ -65919,8 +66662,8 @@
       "courseId": "0102",
       "courseName": "Lic Computação - Foz",
       "sourceName": "LIC COMPUTAÇÃO - FOZ",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:37   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 9,
       "classCount": 9,
@@ -65944,8 +66687,8 @@
       "courseId": "0103",
       "courseName": "Lic Computação - Iba",
       "sourceName": "LIC COMPUTAÇÃO - IBA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:37   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:15   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 9,
       "classCount": 9,
@@ -65969,8 +66712,8 @@
       "courseId": "0104",
       "courseName": "Lic Computação - Con",
       "sourceName": "LIC COMPUTAÇÃO - CON",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:38   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:16   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 8,
       "classCount": 8,
@@ -65994,8 +66737,8 @@
       "courseId": "0105",
       "courseName": "Lic Computação - Cla",
       "sourceName": "LIC COMPUTAÇÃO - CLA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:38   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:16   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 9,
       "classCount": 9,
@@ -66019,8 +66762,8 @@
       "courseId": "0106",
       "courseName": "Engenharia Mecatrônica",
       "sourceName": "ENGENHARIA MECATRÔNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:39   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-22T07-02-56Z",
       "disciplineCount": 24,
       "classCount": 25,
@@ -66063,8 +66806,8 @@
       "courseId": "0001",
       "courseName": "Ciências Biológicas",
       "sourceName": "CIÊNCIAS BIOLÓGICAS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:39   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:17   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-25T07-00-18Z",
       "disciplineCount": 53,
       "classCount": 59,
@@ -66304,8 +67047,8 @@
       "courseId": "0002",
       "courseName": "Ciência Da Computação",
       "sourceName": "CIÊNCIA DA COMPUTAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:41   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:18   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 55,
       "classCount": 56,
@@ -66329,8 +67072,8 @@
       "courseId": "0005",
       "courseName": "Agronomia",
       "sourceName": "AGRONOMIA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:42   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:19   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-25T21-28-57Z",
       "disciplineCount": 77,
       "classCount": 97,
@@ -66380,8 +67123,8 @@
       "courseId": "0002",
       "courseName": "Tec. Proc. Quím.",
       "sourceName": "TEC. PROC. QUÍM.",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:44   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:21   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 49,
       "classCount": 55,
@@ -66405,8 +67148,8 @@
       "courseId": "0007",
       "courseName": "Eng. Eletrônica",
       "sourceName": "ENG. ELETRÔNICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:45   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:21   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 107,
       "classCount": 144,
@@ -66502,8 +67245,8 @@
       "courseId": "0008",
       "courseName": "Língua Inglesa - Calem",
       "sourceName": "LÍNGUA INGLESA - CALEM",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:46   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:22   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 3,
       "classCount": 3,
@@ -66527,8 +67270,8 @@
       "courseId": "0009",
       "courseName": "Eng. Civil",
       "sourceName": "ENG. CIVIL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:46   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:22   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 97,
       "classCount": 132,
@@ -66644,8 +67387,8 @@
       "courseId": "0011",
       "courseName": "Lic. Em Matemática",
       "sourceName": "LIC. EM MATEMÁTICA",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:47   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:23   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 56,
       "classCount": 86,
@@ -67207,8 +67950,8 @@
       "courseId": "0017",
       "courseName": "Sist. Para Internet",
       "sourceName": "SIST. PARA INTERNET",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:48   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:24   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 60,
       "classCount": 65,
@@ -67232,9 +67975,9 @@
       "courseId": "0019",
       "courseName": "Eng. De Bioprocessos",
       "sourceName": "ENG. DE BIOPROCESSOS",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:48   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
-      "latestVersionId": "2026-12-04T06-59-53Z",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:24   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "latestVersionId": "2026-12-05T06-56-43Z",
       "disciplineCount": 88,
       "classCount": 121,
       "versions": [
@@ -67822,6 +68565,26 @@
               ]
             }
           ]
+        },
+        {
+          "versionId": "2026-12-05T06-56-43Z",
+          "capturedAt": "2026-12-05T06:56:43.301Z",
+          "sourceLastUpdatedAt": "05/12/2026 03:59:23   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+          "fingerprint": "d1368a33a314686775e3bc2396a78fe73e078d8b546230cc72ab4e8625c7e680",
+          "snapshotPath": "data/portal-aluno/snapshots/2026-2/toledo/0019/2026-12-05T06-56-43Z.json",
+          "previousVersionId": "2026-12-04T06-59-53Z",
+          "changeCount": 1,
+          "changes": [
+            {
+              "type": "changed",
+              "codigo": "EBP47G",
+              "nome": "Gestão Lean De Processos",
+              "fields": [
+                "turmas[0].optativa_matrizes[0]",
+                "turmas[1].optativa_matrizes[0]"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -67832,8 +68595,8 @@
       "courseId": "0020",
       "courseName": "Eng. De Computação",
       "sourceName": "ENG. DE COMPUTAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:49   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:25   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-18T07-01-59Z",
       "disciplineCount": 113,
       "classCount": 144,
@@ -68806,8 +69569,8 @@
       "courseId": "0041",
       "courseName": "Língua Alemã - Calem",
       "sourceName": "LÍNGUA ALEMÃ - CALEM",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:50   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:25   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-09-19T20-29-03Z",
       "disciplineCount": 2,
       "classCount": 2,
@@ -68831,8 +69594,8 @@
       "courseId": "0036",
       "courseName": "Engenharia Têxtil",
       "sourceName": "ENGENHARIA TÊXTIL",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:03:26   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:05:01   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-10-30T07-02-44Z",
       "disciplineCount": 0,
       "classCount": 0,
@@ -68856,8 +69619,8 @@
       "courseId": "0013",
       "courseName": "Administração",
       "sourceName": "ADMINISTRAÇÃO",
-      "lastCheckedAt": "2026-12-04T07:03:01.268Z",
-      "latestSourceUpdatedAt": "04/12/2026 04:07:43   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+      "lastCheckedAt": "2026-12-05T07:04:49.671Z",
+      "latestSourceUpdatedAt": "05/12/2026 04:07:20   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
       "latestVersionId": "2026-11-07T07-03-23Z",
       "disciplineCount": 0,
       "classCount": 0,
