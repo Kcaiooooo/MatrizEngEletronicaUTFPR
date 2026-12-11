@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "versionId": "2026-12-11T06-56-16Z",
+  "capturedAt": "2026-12-11T06:56:16.065Z",
+  "sourceLastUpdatedAt": "11/12/2026 03:58:56   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+  "semester": "2026-2",
+  "campus": {
+    "id": "toledo",
+    "name": "Toledo",
+    "code": "09"
+  },
+  "course": {
+    "id": "0043",
+    "name": "Ciência De Dados E Ia",
+    "sourceName": "CIÊNCIA DE DADOS E IA"
+  },
+  "source": {
+    "id": "utfpr-portal-aluno",
+    "name": "Sistema Acadêmico UTFPR",
+    "baseUrl": "https://sistemas2.utfpr.edu.br",
+    "sessionCampusCode": "01",
+    "url": "https://sistemas2.utfpr.edu.br/dpls/sistema/aluno01/mplistahorario.inicioAluno?p_curscodnr=43"
+  },
+  "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "previousVersionId": null,
+  "changes": [],
+  "payload": {
+    "curso": "CIÊNCIA DE DADOS E IA",
+    "ultima_atualizacao": "11/12/2026 03:58:56   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+    "regras_horarios": {
+      "marcadores": [],
+      "sede_sem_marcador": null
+    },
+    "disciplinas": []
+  }
+}
