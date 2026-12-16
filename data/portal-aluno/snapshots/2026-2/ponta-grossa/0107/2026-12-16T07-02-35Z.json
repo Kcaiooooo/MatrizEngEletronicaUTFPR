@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "versionId": "2026-12-16T07-02-35Z",
+  "capturedAt": "2026-12-16T07:02:35.788Z",
+  "sourceLastUpdatedAt": "16/12/2026 04:05:47   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+  "semester": "2026-2",
+  "campus": {
+    "id": "ponta-grossa",
+    "name": "Ponta Grossa",
+    "code": "06"
+  },
+  "course": {
+    "id": "0107",
+    "name": "Tecnol. Em Ia",
+    "sourceName": "TECNOL. EM IA"
+  },
+  "source": {
+    "id": "utfpr-portal-aluno",
+    "name": "Sistema Acadêmico UTFPR",
+    "baseUrl": "https://sistemas2.utfpr.edu.br",
+    "sessionCampusCode": "01",
+    "url": "https://sistemas2.utfpr.edu.br/dpls/sistema/aluno01/mplistahorario.inicioAluno?p_curscodnr=107"
+  },
+  "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "previousVersionId": null,
+  "changes": [],
+  "payload": {
+    "curso": "TECNOL. EM IA",
+    "ultima_atualizacao": "16/12/2026 04:05:47   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+    "regras_horarios": {
+      "marcadores": [],
+      "sede_sem_marcador": null
+    },
+    "disciplinas": []
+  }
+}

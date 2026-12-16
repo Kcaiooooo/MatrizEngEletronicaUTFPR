@@ -62,6 +62,11 @@
           "id": "0036",
           "portalId": "36",
           "name": "Engenharia Têxtil"
+        },
+        {
+          "id": "0037",
+          "portalId": "37",
+          "name": "Ia E Ciência De Dados"
         }
       ]
     },
@@ -251,6 +256,11 @@
           "id": "0096",
           "portalId": "96",
           "name": "Eng. Computação"
+        },
+        {
+          "id": "0099",
+          "portalId": "99",
+          "name": "Tecnol. Em Ia"
         }
       ]
     },
@@ -560,6 +570,11 @@
           "id": "0042",
           "portalId": "42",
           "name": "Português Para Estrang"
+        },
+        {
+          "id": "0046",
+          "portalId": "46",
+          "name": "Tecnol. Em Ia"
         }
       ]
     },
@@ -617,6 +632,11 @@
           "id": "0028",
           "portalId": "28",
           "name": "Eng. Amb. Sanitária"
+        },
+        {
+          "id": "0034",
+          "portalId": "34",
+          "name": "Tecnol Em Jogos Com Ia"
         }
       ]
     },
@@ -664,6 +684,11 @@
           "id": "0016",
           "portalId": "16",
           "name": "Arquitet E Urbanismo"
+        },
+        {
+          "id": "0018",
+          "portalId": "18",
+          "name": "Inteligência Artif"
         }
       ]
     },
@@ -955,6 +980,16 @@
           "id": "0272",
           "portalId": "272",
           "name": "Química"
+        },
+        {
+          "id": "0274",
+          "portalId": "274",
+          "name": "Ciência De Dados E Ia"
+        },
+        {
+          "id": "0275",
+          "portalId": "275",
+          "name": "Tec Gestão Com Ia"
         }
       ]
     },
@@ -1142,6 +1177,11 @@
           "id": "0106",
           "portalId": "106",
           "name": "Engenharia Mecatrônica"
+        },
+        {
+          "id": "0107",
+          "portalId": "107",
+          "name": "Tecnol. Em Ia"
         }
       ]
     },
@@ -1169,6 +1209,11 @@
           "id": "0013",
           "portalId": "13",
           "name": "Administração"
+        },
+        {
+          "id": "0014",
+          "portalId": "14",
+          "name": "Ia Para Gestão"
         }
       ]
     },

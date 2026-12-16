@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "versionId": "2026-12-16T07-02-35Z",
+  "capturedAt": "2026-12-16T07:02:35.788Z",
+  "sourceLastUpdatedAt": "16/12/2026 04:02:56   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+  "semester": "2026-2",
+  "campus": {
+    "id": "campo-mourao",
+    "name": "Campo Mourão",
+    "code": "03"
+  },
+  "course": {
+    "id": "0062",
+    "name": "Tecnol Ia Aplicada",
+    "sourceName": "TECNOL IA APLICADA"
+  },
+  "source": {
+    "id": "utfpr-portal-aluno",
+    "name": "Sistema Acadêmico UTFPR",
+    "baseUrl": "https://sistemas2.utfpr.edu.br",
+    "sessionCampusCode": "01",
+    "url": "https://sistemas2.utfpr.edu.br/dpls/sistema/aluno01/mplistahorario.inicioAluno?p_curscodnr=62"
+  },
+  "fingerprint": "008d267f0d1fcafe00f2847f0ab03d501ae4dbe469581269d85c1e0b4fc71d68",
+  "previousVersionId": "2026-09-19T20-29-03Z",
+  "changes": [
+    {
+      "type": "added",
+      "codigo": "HUM001",
+      "nome": "Filosofia Da Ciência E Da Tecnologia"
+    },
+    {
+      "type": "added",
+      "codigo": "HUM002",
+      "nome": "Fundamentos Da Ética"
+    },
+    {
+      "type": "added",
+      "codigo": "HUM003",
+      "nome": "História E Cultura Afro-Brasileira"
+    },
+    {
+      "type": "added",
+      "codigo": "HUM004",
+      "nome": "Inglês Como Leitura E Interação"
+    },
+    {
+      "type": "added",
+      "codigo": "HUM007",
+      "nome": "Liderança E Relações Interpessoais"
+    },
+    {
+      "type": "added",
+      "codigo": "HUM008",
+      "nome": "Linguagem, Cultura E Sociedade"
+    },
+    {
+      "type": "added",
+      "codigo": "HUM009",
+      "nome": "Mercosul, Fronteira E Desenvolvimento Regional"
+    },
+    {
+      "type": "added",
+      "codigo": "HUM012",
+      "nome": "Tecnologia E Sociedade"
+    }
+  ],
+  "payload": {
+    "curso": "TECNOL IA APLICADA",
+    "ultima_atualizacao": "16/12/2026 04:02:56   OBS: este arquivo será atualizado em no máximo 2 (duas) horas.",
+    "regras_horarios": {
+      "marcadores": [],
+      "sede_sem_marcador": null
+    },
+    "disciplinas": [
+      {
+        "codigo": "HUM001",
+        "nome": "Filosofia Da Ciência E Da Tecnologia",
+        "creditos": 2,
+        "creditos_assincronos": 0,
+        "horas_extensionistas": 0,
+        "turmas": [
+          {
+            "codigo": "HUMA",
+            "enquadramento": "Presencial",
+            "vagas_total": 44,
+            "vagas_calouros": 0,
+            "reserva": "Sem Reserva",
+            "prioridade_cursos": [],
+            "horarios": [
+              {
+                "horario": "4N4",
+                "sala": "D108",
+                "sede": null
+              },
+              {
+                "horario": "4N5",
+                "sala": "D108",
+                "sede": null
+              }
+            ],
+            "professores": [
+              "Frederico Lopes De Oliveira Diehl"
+            ],
+            "optativa_matrizes": [
+              "Matriz:94",
+              "Matriz:93",
+              "Matriz:84",
+              "Matriz:91",
+              "Matriz:89",
+              "Matriz:85",
+              "Matriz:87",
+              "Matriz:86",
+              "Matriz:88"
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "HUM002",
+        "nome": "Fundamentos Da Ética",
+        "creditos": 2,
+        "creditos_assincronos": 0,
+        "horas_extensionistas": 0,
+        "turmas": [
+          {
+            "codigo": "HUMA",
+            "enquadramento": "Presencial",
+            "vagas_total": 44,
+            "vagas_calouros": 0,
+            "reserva": "Sem Reserva",
+            "prioridade_cursos": [],
+            "horarios": [
+              {
+                "horario": "3N2",
+                "sala": "F109",
+                "sede": null
+              },
+              {
+                "horario": "3N3",
+                "sala": "F109",
+                "sede": null
+              }
+            ],
+            "professores": [
+              "Frederico Lopes De Oliveira Diehl"
+            ],
+            "optativa_matrizes": [
+              "Matriz:94",
+              "Matriz:93",
+              "Matriz:84",
+              "Matriz:91",
+              "Matriz:85",
+              "Matriz:86",
+              "Matriz:88"
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "HUM003",
+        "nome": "História E Cultura Afro-Brasileira",
+        "creditos": 2,
+        "creditos_assincronos": 0,
+        "horas_extensionistas": 0,
+        "turmas": [
+          {
+            "codigo": "HUMA",
+            "enquadramento": "Presencial",
+            "vagas_total": 44,
+            "vagas_calouros": 0,
+            "reserva": "Sem Reserva",
+            "prioridade_cursos": [],
+            "horarios": [
+              {
+                "horario": "2N2",
+                "sala": "D105",
+                "sede": null
+              },
+              {
+                "horario": "2N3",
+                "sala": "D105",
+                "sede": null
+              }
+            ],
+            "professores": [
+              "Alex Sandro De Medeiros"
+            ],
+            "optativa_matrizes": [
+              "Matriz:94",
+              "Matriz:93",
+              "Matriz:84",
+              "Matriz:91",
+              "Matriz:89",
+              "Matriz:85",
+              "Matriz:87",
+              "Matriz:86",
+              "Matriz:88"
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "HUM004",
+        "nome": "Inglês Como Leitura E Interação",
+        "creditos": 2,
+        "creditos_assincronos": 0,
+        "horas_extensionistas": 0,
+        "turmas": [
+          {
+            "codigo": "HUMA",
+            "enquadramento": "Presencial",
+            "vagas_total": 22,
+            "vagas_calouros": 0,
+            "reserva": "Sem Reserva",
+            "prioridade_cursos": [],
+            "horarios": [
+              {
+                "horario": "3T4",
+                "sala": "D103",
+                "sede": null
+              },
+              {
+                "horario": "3T5",
+                "sala": "D103",
+                "sede": null
+              }
+            ],
+            "professores": [
+              "Marli Aparecida Pedro"
+            ],
+            "optativa_matrizes": [
+              "Matriz:94",
+              "Matriz:93",
+              "Matriz:84",
+              "Matriz:91",
+              "Matriz:89",
+              "Matriz:85",
+              "Matriz:87",
+              "Matriz:86",
+              "Matriz:88"
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "HUM007",
+        "nome": "Liderança E Relações Interpessoais",
+        "creditos": 2,
+        "creditos_assincronos": 0,
+        "horas_extensionistas": 0,
+        "turmas": [
+          {
+            "codigo": "HUMA",
+            "enquadramento": "Presencial",
+            "vagas_total": 44,
+            "vagas_calouros": 0,
+            "reserva": "Sem Reserva",
+            "prioridade_cursos": [],
+            "horarios": [
+              {
+                "horario": "4T4",
+                "sala": "D108",
+                "sede": null
+              },
+              {
+                "horario": "4T5",
+                "sala": "D108",
+                "sede": null
+              }
+            ],
+            "professores": [
+              "Edson Hirata"
+            ],
+            "optativa_matrizes": [
+              "Matriz:94",
+              "Matriz:93",
+              "Matriz:84",
+              "Matriz:91",
+              "Matriz:89",
+              "Matriz:85",
+              "Matriz:87",
+              "Matriz:86",
+              "Matriz:88"
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "HUM008",
+        "nome": "Linguagem, Cultura E Sociedade",
+        "creditos": 2,
+        "creditos_assincronos": 0,
+        "horas_extensionistas": 0,
+        "turmas": [
+          {
+            "codigo": "HUMA",
+            "enquadramento": "Presencial",
+            "vagas_total": 44,
+            "vagas_calouros": 0,
+            "reserva": "Sem Reserva",
+            "prioridade_cursos": [],
+            "horarios": [
+              {
+                "horario": "5N2",
+                "sala": "D102",
+                "sede": null
+              },
+              {
+                "horario": "5N3",
+                "sala": "D102",
+                "sede": null
+              }
+            ],
+            "professores": [
+              "Mauricio Cesar Menon"
+            ],
+            "optativa_matrizes": [
+              "Matriz:94",
+              "Matriz:63",
+              "Matriz:87",
+              "Matriz:89",
+              "Matriz:93",
+              "Matriz:84",
+              "Matriz:91",
+              "Matriz:85",
+              "Matriz:86",
+              "Matriz:88"
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "HUM009",
+        "nome": "Mercosul, Fronteira E Desenvolvimento Regional",
+        "creditos": 2,
+        "creditos_assincronos": 0,
+        "horas_extensionistas": 0,
+        "turmas": [
+          {
+            "codigo": "HUMA",
+            "enquadramento": "Presencial",
+            "vagas_total": 44,
+            "vagas_calouros": 0,
+            "reserva": "Sem Reserva",
+            "prioridade_cursos": [],
+            "horarios": [
+              {
+                "horario": "5N4",
+                "sala": "D107",
+                "sede": null
+              },
+              {
+                "horario": "5N5",
+                "sala": "D107",
+                "sede": null
+              }
+            ],
+            "professores": [
+              "Emilio Gonzalez"
+            ],
+            "optativa_matrizes": [
+              "Matriz:94",
+              "Matriz:93",
+              "Matriz:84",
+              "Matriz:89",
+              "Matriz:85",
+              "Matriz:87",
+              "Matriz:86",
+              "Matriz:88"
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "HUM012",
+        "nome": "Tecnologia E Sociedade",
+        "creditos": 2,
+        "creditos_assincronos": 0,
+        "horas_extensionistas": 0,
+        "turmas": [
+          {
+            "codigo": "HUMA",
+            "enquadramento": "Presencial",
+            "vagas_total": 44,
+            "vagas_calouros": 0,
+            "reserva": "Sem Reserva",
+            "prioridade_cursos": [],
+            "horarios": [
+              {
+                "horario": "4N2",
+                "sala": "H104",
+                "sede": null
+              },
+              {
+                "horario": "4N3",
+                "sala": "H104",
+                "sede": null
+              }
+            ],
+            "professores": [
+              "Frederico Lopes De Oliveira Diehl"
+            ],
+            "optativa_matrizes": [
+              "Matriz:94",
+              "Matriz:93",
+              "Matriz:84",
+              "Matriz:91",
+              "Matriz:89",
+              "Matriz:85",
+              "Matriz:86",
+              "Matriz:88",
+              "Matriz:87"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
